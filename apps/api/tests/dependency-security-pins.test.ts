@@ -10,6 +10,7 @@ import {
 const repoRoot = resolve(
   dirname(fileURLToPath(import.meta.url)),
   "..",
+  "..",
   ".."
 );
 

@@ -10,6 +10,11 @@
         "pnpm": "11.20.0"
     },
     "packageManager": "pnpm@11.20.0",
+    "pnpm": {
+        "overrides": {
+            "react-router": "7.18.3"
+        }
+    },
     "scripts": {
         "workspace:list": "pnpm --recursive list --depth -1",
         "api:dev": "pnpm --filter @triageforge/api dev",
